@@ -22,6 +22,9 @@
 
 #### Featured Projects
 
+**[E-Commerce Funnel Conversion Analytics](https://github.com/HannaKhomenko/ecommerce-funnel-tableau/raw/main/images/dashboard.png)**<br>
+SQL · BigQuery · Google Analytics 4 · Tableau Public  · Interactive conversion dashboard on GA4 data of the Google Merchandise Store: 7-step sales funnel, CR by segment, time heatmap and landing page matrix. Key finding: 98.6% of sessions end without a purchase, and the biggest drop-off happens at the start of the funnel.
+
 **[Marketing Performance Dashboard](https://github.com/HannaKhomenko/marketing-dashboard-tableau)**<br>
 SQL · Tableau · Facebook and Google Ads dashboard with CTR, CPC, CPL, ROMI and a metric switcher. ROMI is 122%, but "Brand" and "Expansion" campaigns have the highest cost per lead.
 
