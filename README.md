@@ -22,6 +22,9 @@
 
 #### Featured Projects
 
+**[Revenue Metrics Dashboard](https://github.com/HannaKhomenko/revenue-metrics-tableau)**<br>
+SQL · PostgreSQL · DBeaver · Tableau Public · Interactive dashboard on payment data of a mobile game: MRR, ARPPU, churn, LT, LTV and factors of revenue change. Key finding: churn of users is 34.0% vs. 23.1% of revenue, so the users who leave pay less than average.
+
 **[E-Commerce Funnel Conversion Analytics](https://github.com/HannaKhomenko/ecommerce-funnel-tableau/raw/main/images/dashboard.png)**<br>
 SQL · BigQuery · Google Analytics 4 · Tableau Public  · Interactive conversion dashboard on GA4 data of the Google Merchandise Store: 7-step sales funnel, CR by segment, time heatmap and landing page matrix. Key finding: 98.6% of sessions end without a purchase, and the biggest drop-off happens at the start of the funnel.
 
